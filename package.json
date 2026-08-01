@@ -1,0 +1,12 @@
+{
+  "name": "employee-timesheet",
+  "version": "1.0.0",
+  "description": "Employee Timesheet Entry Application",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
